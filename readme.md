@@ -4,6 +4,9 @@ This repository contains the **Terraform** code for the **`kubegrid.in`** enterp
 
 It is designed as a clean, multi-project foundation for hosting **Kubernetes (GKE)**, **DevOps/GitOps tooling**, **managed data services (Cloud SQL & BigQuery)**, and **AI/MLOps model serving** workloads.
 
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/fa06c6ba-3fa4-4421-8634-5977bd94f288" />
+
+
 ---
 
 ## Architecture in Simple Terms
