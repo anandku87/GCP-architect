@@ -78,7 +78,7 @@ resource "google_project" "this" {
 resource "google_project_service" "apis" {
   for_each = merge([
     for proj_id, cfg in local.projects : {
-      for api in cfg.apis : "${proj_id}/${api}" => {
+      for api in toset(cfg.apis) : "${proj_id}/${api}" => {
         project = proj_id
         api     = api
       }
