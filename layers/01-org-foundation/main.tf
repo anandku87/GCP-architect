@@ -34,7 +34,7 @@ locals {
     "prj-kubegrid-net-host" = {
       name   = "KubeGrid Network Host"
       folder = "fldr-shared"
-      apis   = ["compute.googleapis.com", "dns.googleapis.com", "servicenetworking.googleapis.com"]
+      apis   = ["compute.googleapis.com", "dns.googleapis.com", "servicenetworking.googleapis.com", "container.googleapis.com"]
     }
     "prj-kubegrid-data-prod" = {
       name   = "KubeGrid Data and MLOps"
@@ -49,7 +49,7 @@ locals {
     "prj-kubegrid-gke-prod" = {
       name   = "KubeGrid GKE Prod"
       folder = "fldr-workloads"
-      apis   = ["compute.googleapis.com", "container.googleapis.com", "secretmanager.googleapis.com", "artifactregistry.googleapis.com"]
+      apis   = ["compute.googleapis.com", "container.googleapis.com", "secretmanager.googleapis.com", "artifactregistry.googleapis.com", "container.googleapis.com"]
     }
   }
 }
