@@ -1,0 +1,18 @@
+terraform {
+  required_version = ">= 1.8.0"
+
+  required_providers {
+    google = {
+      source  = "hashicorp/google"
+      version = "~> 6.0"
+    }
+  }
+}
+
+provider "google" {
+  project               = var.dev_project_id
+  region                = var.region
+  billing_project       = var.infra_project_id
+  user_project_override = true
+}
+
