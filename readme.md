@@ -66,7 +66,7 @@ Each folder inside `layers/` manages one domain with its own Terraform state so 
 | `layers/02-network-shared-vpc` | **Completed** | Shared VPC, subnets, Cloud NAT, PSA, firewalls, GKE subnet IAM |
 | `layers/03-shared-services` | **Completed** | Artifact Registry (`kubegrid-docker`, `kubegrid-python`), Cloud DNS (`kubegrid-in-public`), GitHub Actions WIF (`sa-github-ci`) |
 | `layers/04-data-mlops` | **Completed** | BigQuery (`kubegrid_mlops`), GCS model bucket (`kubegrid-ml-models-518415`), private Cloud SQL PostgreSQL 16 (behind `enable_cloud_sql = false`) |
-| `layers/05-gke-dev` | Planned | Private zonal Dev GKE cluster (free control plane tier, Spot pool, Dataplane V2, Workload Identity) |
+| `layers/05-gke-dev` | **Completed** | Private zonal Dev GKE cluster (free control plane tier, Spot pool, Dataplane V2, Workload Identity) |
 | `layers/06-gke-prod` | Planned | Private Prod GKE cluster (HA system pool, GPU inference pool) |
 
 **Kubernetes Add-ons (deployed later via ArgoCD GitOps):**
